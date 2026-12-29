@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SHADBILL — a disciplined paper-trading challenge and learning platform.">
+  <title>SHADBILL | Trade. Prove. Progress.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="SHADBILL home">
+        <span class="brand-mark">S</span><span>SHADBILL<span class="brand-dot">.</span><small>TRADING SIMULATOR</small></span>
+      </a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="side-nav">
+        <a class="nav-link active" href="#home" data-page="home"><span>◈</span> Overview</a>
+        <a class="nav-link" href="#challenges" data-page="challenges"><span>▣</span> Challenges</a>
+        <a class="nav-link" href="#dashboard" data-page="dashboard"><span>▥</span> Trader dashboard</a>
+        <a class="nav-link" href="#leaderboard" data-page="leaderboard"><span>♙</span> Leaderboard</a>
+        <a class="nav-link" href="#rules" data-page="rules"><span>☷</span> Trading rules</a>
+      </nav>
+      <div class="side-label side-admin-label">MANAGEMENT</div>
+      <nav class="side-nav">
+        <a class="nav-link" href="#admin" data-page="admin"><span>⚙</span> Admin panel</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="demo-tag"><span class="pulse"></span> SIMULATION MODE</div>
+        <p>Practice with virtual funds. No real capital is traded.</p>
+        <div class="profile-mini"><div class="avatar">SB</div><div><b>Demo Trader</b><small>Starter profile</small></div></div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuBtn" aria-label="Open navigation">☰</button>
+        <div class="breadcrumb">Workspace <span>/</span> <b id="pageName">Overview</b></div>
+        <div class="top-actions"><span class="market-status"><i></i> Paper market</span><button class="outline-btn" id="resetBtn">Reset demo</button></div>
+      </header>
+
+      <section class="page active" id="page-home">
+        <div class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow"><span></span> THE SHADBILL STANDARD</div>
+            <h1>Trade with discipline.<br><em>Prove your process.</em></h1>
+            <p>A structured environment to practise risk management, build consistency and measure your trading decisions — without risking real money.</p>
+            <div class="hero-actions"><a class="primary-btn" href="#challenges">Explore challenges <span>↗</span></a><a class="text-btn" href="#rules">Read the rules</a></div>
+          </div>
+          <div class="hero-art">
+            <div class="art-top"><span>SHADBILL / SIMULATION</span><span>01 — 04</span></div>
+            <div class="chart-title">Performance overview <b>DEMO</b></div>
+            <div class="chart-value">+2.48% <span>sample data</span></div>
+            <svg viewBox="0 0 440 170" role="img" aria-label="Decorative sample performance chart">
+              <defs><linearGradient id="area" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#6ba7ff" stop-opacity=".3"/><stop offset="1" stop-color="#6ba7ff" stop-opacity="0"/></linearGradient></defs>
+              <path d="M0 135 L35 119 L65 126 L95 90 L125 101 L155 78 L185 91 L215 53 L245 68 L275 43 L305 55 L335 28 L365 42 L400 15 L440 24 L440 170 L0 170Z" fill="url(#area)"/>
+              <path d="M0 135 L35 119 L65 126 L95 90 L125 101 L155 78 L185 91 L215 53 L245 68 L275 43 L305 55 L335 28 L365 42 L400 15 L440 24" fill="none" stroke="#8ebcff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M0 45H440 M0 88H440 M0 131H440" stroke="#fff" opacity=".09" stroke-dasharray="4 7"/>
+            </svg>
+            <div class="chart-foot"><span>ILLUSTRATIVE ONLY</span><span>NOT LIVE MARKET DATA</span></div>
+          </div>
+        </div>
+
+        <div class="section-heading"><div><div class="eyebrow dark">PLATFORM SNAPSHOT</div><h2>Your trading workspace</h2></div><span class="muted">A simple place to learn and track progress.</span></div>
+        <div class="stat-grid">
+          <article class="stat-card"><div class="stat-label">Virtual starting balance <span>◉</span></div><strong id="homeBalance">$10,000.00</strong><small>Demo account equity</small></article>
+          <article class="stat-card"><div class="stat-label">Net simulated P/L <span>↗</span></div><strong id="homePnl" class="positive">$0.00</strong><small>Since your last reset</small></article>
+          <article class="stat-card"><div class="stat-label">Active challenge <span>▣</span></div><strong id="homeChallenge">Starter 10K</strong><small>Practice account</small></article>
+          <article class="stat-card"><div class="stat-label">Trading days <span>◷</span></div><strong id="homeDays">0</strong><small>Recorded in this browser</small></article>
+        </div>
+        <div class="home-columns">
+          <article class="panel"><div class="panel-head"><div><h3>Start with the essentials</h3><p>Build habits before you focus on results.</p></div><span class="panel-icon">✦</span></div>
+            <a class="action-row" href="#challenges"><span class="action-icon">01</span><span><b>Choose a practice account</b><small>Select a virtual balance and review its objectives.</small></span><span class="arrow">↗</span></a>
+            <a class="action-row" href="#dashboard"><span class="action-icon">02</span><span><b>Record a simulated trade</b><small>Log a result to understand performance tracking.</small></span><span class="arrow">↗</span></a>
+            <a class="action-row" href="#rules"><span class="action-icon">03</span><span><b>Understand risk limits</b><small>Learn how daily and total drawdown are measured.</small></span><span class="arrow">↗</span></a>
+          </article>
+          <article class="quote-panel"><div class="quote-mark">“</div><h3>Consistency is a process, not a lucky day.</h3><p>Focus on repeatable decisions, controlled risk and honest review.</p><div class="quote-line"></div><small>THE SHADBILL PRINCIPLE</small></article>
+        </div>
+      </section>
+
+      <section class="page" id="page-challenges">
+        <div class="page-intro"><div class="eyebrow dark">PRACTICE PROGRAMMES</div><h1>Choose your challenge.</h1><p>Every account is simulated. Select a virtual balance to load its objectives into your demo dashboard.</p></div>
+        <div class="challenge-grid">
+          <article class="challenge-card"><div class="challenge-top"><span>01 / ENTRY</span><span class="chip">FOUNDATION</span></div><h2>$5,000</h2><p class="challenge-sub">Foundation account</p><div class="challenge-rule"><span>Profit objective</span><b>8%</b></div><div class="challenge-rule"><span>Daily loss limit</span><b>3%</b></div><div class="challenge-rule"><span>Maximum loss</span><b>6%</b></div><button class="select-challenge" data-balance="5000" data-name="Foundation 5K">Select account <span>→</span></button></article>
+          <article class="challenge-card featured"><div class="featured-ribbon">POPULAR PRACTICE SIZE</div><div class="challenge-top"><span>02 / CORE</span><span class="chip">STANDARD</span></div><h2>$10,000</h2><p class="challenge-sub">Core account</p><div class="challenge-rule"><span>Profit objective</span><b>8%</b></div><div class="challenge-rule"><span>Daily loss limit</span><b>3%</b></div><div class="challenge-rule"><span>Maximum loss</span><b>6%</b></div><button class="select-challenge" data-balance="10000" data-name="Core 10K">Select account <span>→</span></button></article>
+          <article class="challenge-card"><div class="challenge-top"><span>03 / ADVANCED</span><span class="chip">PROGRESS</span></div><h2>$25,000</h2><p class="challenge-sub">Progress account</p><div class="challenge-rule"><span>Profit objective</span><b>8%</b></div><div class="challenge-rule"><span>Daily loss limit</span><b>3%</b></div><div class="challenge-rule"><span>Maximum loss</span><b>6%</b></div><button class="select-challenge" data-balance="25000" data-name="Progress 25K">Select account <span>→</span></button></article>
+          <article class="challenge-card"><div class="challenge-top"><span>04 / ELITE</span><span class="chip">MASTERY</span></div><h2>$50,000</h2><p class="challenge-sub">Mastery account</p><div class="challenge-rule"><span>Profit objective</span><b>8%</b></div><div class="challenge-rule"><span>Daily loss limit</span><b>3%</b></div><div class="challenge-rule"><span>Maximum loss</span><b>6%</b></div><button class="select-challenge" data-balance="50000" data-name="Mastery 50K">Select account <span>→</span></button></article>
+        </div>
+        <div class="notice"><b>Important:</b> These are sample educational settings, not an offer of funded trading. No brokerage connection, real capital, payout or evaluation certification is provided.</div>
+      </section>
+
+      <section class="page" id="page-dashboard">
+        <div class="page-intro dashboard-intro"><div><div class="eyebrow dark">PERSONAL PERFORMANCE</div><h1>Trader dashboard.</h1><p>Review your demo account and record practice outcomes.</p></div><div class="account-pill"><span class="pulse"></span><span><small>ACTIVE SIMULATION</small><b id="dashAccountName">Core 10K</b></span></div></div>
+        <div class="dashboard-stats">
+          <article class="metric-card"><small>ACCOUNT BALANCE</small><strong id="dashBalance">$10,000.00</strong><span>Virtual funds</span></article>
+          <article class="metric-card"><small>NET PROFIT / LOSS</small><strong id="dashPnl" class="positive">$0.00</strong><span id="dashPnlPct">0.00% return</span></article>
+          <article class="metric-card"><small>PROFIT TARGET</small><strong id="dashTarget">$800.00</strong><span>8% objective</span></article>
+          <article class="metric-card"><small>TRADES RECORDED</small><strong id="dashTrades">0</strong><span>Practice log entries</span></article>
+        </div>
+        <div class="dashboard-columns">
+          <article class="panel trade-panel"><div class="panel-head"><div><h3>Record a practice trade</h3><p>Enter a simulated outcome in dollars.</p></div><span class="panel-icon">＋</span></div>
+            <form id="tradeForm">
+              <label for="tradeResult">Trade result (USD)</label><input id="tradeResult" type="number" step="0.01" placeholder="e.g. 125 or -75" required>
+              <label for="tradeNote">Trade note <span class="optional">OPTIONAL</span></label><input id="tradeNote" type="text" maxlength="80" placeholder="e.g. EURUSD — followed my plan">
+              <div class="form-help">Use positive values for a simulated gain and negative values for a simulated loss.</div>
+              <button class="primary-btn full" type="submit">Save practice trade <span>→</span></button>
+            </form>
+          </article>
+          <article class="panel"><div class="panel-head"><div><h3>Challenge limits</h3><p>Illustrative limits based on starting balance.</p></div></div>
+            <div class="limit-line"><span>Daily loss limit</span><b id="dailyLimit">$300.00</b></div><div class="limit-track"><i style="width:0%"></i></div>
+            <div class="limit-line"><span>Maximum loss limit</span><b id="maxLimit">$600.00</b></div><div class="limit-track"><i style="width:0%"></i></div>
+            <div class="limit-line"><span>Profit objective</span><b id="profitLimit">$800.00</b></div><div class="limit-track"><i style="width:0%"></i></div>
+            <p class="fine-print">This demo does not calculate intraday equity drawdown or enforce a broker's rules. It only totals the results you enter.</p>
+          </article>
+        </div>
+        <article class="panel history-panel"><div class="panel-head"><div><h3>Trade history</h3><p>Your latest simulated entries.</p></div><span class="muted" id="tradeCountLabel">0 entries</span></div>
+          <div class="table-wrap"><table><thead><tr><th>DATE</th><th>TRADE NOTE</th><th>RESULT</th><th>STATUS</th></tr></thead><tbody id="tradeRows"><tr><td colspan="4" class="empty-row">No practice trades yet. Record your first entry above.</td></tr></tbody></table></div>
+        </article>
+      </section>
+
+      <section class="page" id="page-leaderboard">
+        <div class="page-intro"><div class="eyebrow dark">COMMUNITY PERFORMANCE</div><h1>Leaderboard.</h1><p>Example profiles demonstrate how a community ranking could look. These are fictional sample entries.</p></div>
+        <article class="panel leaderboard-panel"><div class="panel-head"><div><h3>Top practice performers</h3><p>Illustrative rankings — not verified trader results.</p></div><span class="chip">DEMO DATA</span></div>
+          <div class="table-wrap"><table><thead><tr><th>RANK</th><th>TRADER</th><th>ACCOUNT</th><th>RETURN</th><th>STATUS</th></tr></thead><tbody id="leaderRows"></tbody></table></div>
+        </article>
+        <div class="notice"><b>Privacy note:</b> This free static demo stores your entries only in this browser. It does not publish your activity to other users or create a shared online leaderboard.</div>
+      </section>
+
+      <section class="page" id="page-rules">
+        <div class="page-intro"><div class="eyebrow dark">THE SHADBILL FRAMEWORK</div><h1>Trading rules.</h1><p>Clear practice parameters help traders understand discipline, risk and consistency.</p></div>
+        <div class="rules-layout">
+          <article class="panel rules-main"><div class="rule-block"><span class="rule-number">01</span><div><h3>Profit objective</h3><p>The sample challenge objective is 8% of the initial virtual balance. It is a learning milestone, not a promise of performance.</p></div><b>8%</b></div>
+            <div class="rule-block"><span class="rule-number">02</span><div><h3>Daily loss reference</h3><p>The example daily loss reference is 3% of the initial virtual balance. A real evaluation may calculate daily loss using equity, balance, closed trades, floating P/L and a reset time.</p></div><b>3%</b></div>
+            <div class="rule-block"><span class="rule-number">03</span><div><h3>Maximum loss reference</h3><p>The example overall loss reference is 6% of the initial virtual balance. Actual drawdown models vary by provider and account type.</p></div><b>6%</b></div>
+            <div class="rule-block"><span class="rule-number">04</span><div><h3>Responsible practice</h3><p>Record the reason for each trade, respect your planned risk, and review decisions rather than chasing a target.</p></div><b>∞</b></div>
+          </article>
+          <aside class="rules-side"><div class="quote-panel"><div class="eyebrow">OUR PHILOSOPHY</div><h3>Protect the process before pursuing the outcome.</h3><p>Good trading practice starts with a plan, measured risk and honest records.</p></div><div class="panel"><h3>What this platform is</h3><ul class="check-list"><li>Free paper-trading practice</li><li>Virtual balances only</li><li>Manual trade journal</li><li>Browser-based demo</li></ul><h3 class="not-title">What this platform is not</h3><ul class="cross-list"><li>A broker or investment service</li><li>A real funded account</li><li>A payout or profit guarantee</li><li>A live market data terminal</li></ul></div></aside>
+        </div>
+      </section>
+
+      <section class="page" id="page-admin">
+        <div class="page-intro"><div class="eyebrow dark">LOCAL DEMONSTRATION</div><h1>Admin panel.</h1><p>Preview basic platform controls. This panel is local to this browser and is not secured for public administration.</p></div>
+        <div class="notice warning"><b>Security limitation:</b> Do not use this client-side demo to manage real users, money, credentials or private data. A production admin area requires a secure backend, authentication and access controls.</div>
+        <div class="stat-grid admin-stats"><article class="stat-card"><div class="stat-label">Local trade entries</div><strong id="adminTrades">0</strong><small>Stored in this browser</small></article><article class="stat-card"><div class="stat-label">Selected virtual account</div><strong id="adminAccount">10K</strong><small>Current demo account</small></article><article class="stat-card"><div class="stat-label">Virtual equity</div><strong id="adminEquity">$10,000</strong><small>Not real funds</small></article></div>
+        <div class="admin-grid"><article class="panel"><div class="panel-head"><div><h3>Platform settings</h3><p>Change the local demo defaults.</p></div></div><label class="toggle-row"><span><b>Display demo notice</b><small>Keep simulation disclaimers visible.</small></span><input type="checkbox" id="noticeToggle" checked></label><label class="toggle-row"><span><b>Allow trade logging</b><small>Enable the practice trade form.</small></span><input type="checkbox" id="loggingToggle" checked></label><button class="outline-btn danger-btn" id="clearTrades">Clear local trade history</button></article>
+          <article class="panel"><div class="panel-head"><div><h3>Production checklist</h3><p>Before launching a public platform.</p></div></div><ul class="check-list"><li>Backend database and API</li><li>Secure user authentication</li><li>Role-based admin access</li><li>Server-side challenge calculations</li><li>Privacy policy and terms</li><li>Independent security testing</li></ul></article></div>
+      </section>
+      <footer><span>© 2026 SHADBILL. Educational paper-trading concept.</span><span>TRADE. PROVE. PROGRESS.</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
